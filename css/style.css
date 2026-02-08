@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* ===== BÀI 1 ===== */
+.carousel {
+  max-width: 800px;
+  overflow: hidden;
+  position: relative;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.slides img {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ===== BÀI 2 ===== */
+.todo-grid {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.todo-grid div {
+  background: #f2f2f2;
+  padding: 8px;
+}
+
+/* ===== BÀI 3 ===== */
+#firework {
+  display: none;
+  width: 20px;
+  height: 20px;
+  background: red;
+  border-radius: 50%;
+  margin-top: 20px;
+  animation: boom 1s infinite;
+}
+
+@keyframes boom {
+  from { transform: scale(1); opacity: 1; }
+  to { transform: scale(5); opacity: 0; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .todo-grid {
+    grid-template-columns: 1fr;
+  }
+}
